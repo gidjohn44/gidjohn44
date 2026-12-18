@@ -1,5 +1,5 @@
 {
- "key": "ca9288c0",
+ "key": "dc9d4201",
  "stars": 0,
  "contributions": 6,
  "repos": 2,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
